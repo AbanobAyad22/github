@@ -22,7 +22,7 @@ jobs:
               with:
                 context: ./app/
                 push: true
-                tags: abanobayad/mycicdapp
+                tags: abanobayad/myfinalapp2026
 
     apply:
         runs-on: ubuntu-latest
