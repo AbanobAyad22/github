@@ -3,10 +3,11 @@ kind: Service
 metadata:
   name: my-service
 spec:
-  type: LoadBalancer
+  type: NodePort
   selector:
     app: nginx
   ports:
     - protocol: TCP
       port: 3000
       targetPort: 3000
+      nodePort: 30005

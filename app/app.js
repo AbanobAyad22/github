@@ -4,7 +4,7 @@ const PORT = 3000;
 
 // Define a basic route that sends text to the browser
 app.get('/', (req, res) => {
-    res.send('Hello, we are finished cicd cource');
+    res.send('Hello, ya 7amada!');
 });
 
 // Start the server and listen on port 3000
