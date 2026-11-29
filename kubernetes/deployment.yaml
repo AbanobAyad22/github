@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: mycustom-image
-        image: abanobayad/myfinalapp2026:latest
+        image: abanobayad/mycicdappnode:latest
         ports:
         - containerPort: 3000
